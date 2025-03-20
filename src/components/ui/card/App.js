@@ -1,25 +1,21 @@
-const App = () => {
+import Icons from "./Icons";
+
+const App = ({ portrait }) => {
     return (
-        <div className="border border-gray-200 rounded-lg shadow-md p-4 w-72 h-[380px] bg-white overflow-hidden">
+        <div
+            className={`border border-gray-200 rounded-lg shadow-md p-4 ${portrait ? "w-full h-full flex items-center" : "w-72"} h-[380px] bg-white overflow-hidden`}>
             {/* Product Image & Action Buttons */}
-            <div className="relative">
+            <div className={`relative ${portrait ? "w-1/3" : "w-full"}`}>
                 <img
                     src="image.png"
                     alt="Product"
-                    className="w-full h-48 object-cover rounded-lg"
+                    className={`object-cover rounded-lg`}
                 />
-                <div className="absolute top-2 right-2 flex flex-col space-y-2">
-
-                    {
-                        [<i className="ri-heart-line"></i>, <i className="ri-eye-line"></i>].map((icon) => <button className="bg-white p-2 w-11 rounded-full shadow-md flex justify-center items-center cursor-pointer hover:bg-teal-500 hover:text-white text-xl transition-all duration-500 ease-in-out">{icon}
-                        </button>)
-                    }
-
-                </div>
+                {!portrait ? <Icons floating={true} /> : null}
             </div>
 
             {/* Product Details */}
-            <div className="relative bg-white hover:top-[-60px] pt-3 flex flex-col gap-0.5 top-0 transition-all duration-300">
+            <div className={`relative flex-1 bg-white ${!portrait ? "hover:top-[-60px]" : ""} pt-3 flex flex-col gap-0.5 top-0 transition-all duration-300`}>
                 <p className="text-gray-500 text-sm">Indoor Play</p>
                 <h3 className="font-bold text-lg">Galore: Rev Up The Playtimes Excitement!</h3>
 
@@ -35,10 +31,15 @@ const App = () => {
                 </div>
 
                 {/* Add to Cart Button */}
-                <button className="group mt-4 w-full bg-teal-500 text-white py-2 rounded-full flex items-center justify-center space-x-2 hover:bg-amber-500 cursor-pointer transition-all duration-300">
-                    <span><i className="ri-luggage-cart-line group-hover"></i></span>
-                    <span>Add To Cart</span>
-                </button>
+                <div className="flex content-center mt-4 gap-3">
+                    <button className={`group bg-teal-500 text-white rounded-full flex items-center justify-center space-x-2 hover:bg-amber-500 cursor-pointer transition-all duration-300 px-6
+                    ${portrait ? "bg-gray-500 w-fit text-sm p-0" : " w-full py-2"}`}>
+                        <span><i className="ri-luggage-cart-line group-hover"></i></span>
+                        <span>Add To Cart</span>
+                    </button>
+                    {portrait ? <Icons floating={false} /> : null}
+                </div>
+
             </div>
         </div>
     );
