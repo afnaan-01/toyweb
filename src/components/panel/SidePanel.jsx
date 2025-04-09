@@ -1,101 +1,82 @@
-import { useState } from "react";
-import { FaShoppingBasket, FaSync, FaHeart, FaUser, FaSearch, FaFacebookF, FaXTwitter, FaPinterestP, FaInstagram, FaTiktok, FaPlus, FaTimes } from "react-icons/fa";
-import { MdEmail } from "react-icons/md";
-import { IoClose } from "react-icons/io5";
+import React from "react";
+import "remixicon/fonts/remixicon.css";
 
-export default function SidePanel() {
-  const [isOpen, setIsOpen] = useState(true);
-
+const SidePanel = () => {
   return (
-    <div className="flex">
-      {/* Left Side Icons */}
-      <div className="bg-teal-500 w-20 min-h-screen flex flex-col items-center py-4 text-white">
-        <button
-          onClick={() => setIsOpen(!isOpen)}
-          className="mb-6 bg-white text-teal-500 rounded p-2"
-        >
-          <IoClose size={24} />
-        </button>
-        <IconBadge icon={<FaShoppingBasket />} count={0} />
-        <IconBadge icon={<FaSync />} count={0} />
-        <IconBadge icon={<FaHeart />} count={0} />
-        <IconBadge icon={<FaUser />} />
-        <IconBadge icon={<FaSearch />} />
+    <div className="flex bg-white w-full md:w-full lg:w-[35%] h-screen shadow-lg">
+      {/* Left Sidebar */}
+      <div className="bg-teal-500 w-20 flex flex-col items-center justify-between py-4 text-white">
+        <div className="space-y-4">
+          <button className="bg-white text-teal-500 p-2 rounded shadow">
+            <i className="ri-close-line text-xl"></i>
+          </button>
+          <div className="relative">
+            <i className="ri-shopping-bag-line text-xl"></i>
+            <span className="absolute -top-2 -right-2 text-xs bg-orange-500 rounded-full px-1">0</span>
+          </div>
+          <div className="relative">
+            <i className="ri-loop-right-line text-xl"></i>
+            <span className="absolute -top-2 -right-2 text-xs bg-orange-500 rounded-full px-1">0</span>
+          </div>
+          <div className="relative">
+            <i className="ri-heart-line text-xl"></i>
+            <span className="absolute -top-2 -right-2 text-xs bg-orange-500 rounded-full px-1">0</span>
+          </div>
+          <i className="ri-user-line text-xl"></i>
+          <i className="ri-search-line text-xl"></i>
+        </div>
 
-        {/* Logo */}
-        <div className="rotate-90 text-white text-xl font-bold mt-6">Toyup</div>
-
-        {/* Socials */}
-        <div className="mt-auto flex flex-col gap-4 py-6">
-          <FaFacebookF />
-          <FaXTwitter />
-          <FaPinterestP />
-          <FaInstagram />
-          <FaTiktok />
+        <div className="space-y-4 text-xl">
+          <i className="ri-facebook-line"></i>
+          <i className="ri-twitter-line"></i>
+          <i className="ri-pinterest-line"></i>
+          <i className="ri-instagram-line"></i>
+          <i className="ri-tiktok-line"></i>
         </div>
       </div>
 
-      {/* Right Content */}
-      {isOpen && (
-        <div className="bg-white w-full min-h-screen p-6">
-          <div className="flex items-center gap-4 mb-6">
-            <div className="border rounded px-4 py-2">Select Category</div>
-            <input
-              className="border border-gray-200 p-2 rounded w-full"
-              placeholder="Type Your Products ..."
-            />
+      {/* Right Panel */}
+      <div className="flex-1 bg-white px-6 pt-8">
+        <div className="flex gap-4 mb-6">
+          <div className="flex items-center border rounded px-4 py-2 w-60">
+            <span className="text-gray-500 mr-2">Select Category</span>
+            <i className="ri-arrow-down-s-line ml-auto"></i>
           </div>
-
-          <nav className="space-y-4">
-            {[
-              "Home",
-              "Shop",
-              "Vendor",
-              "Pages",
-              "Elements",
-              "Blog",
-              "Contact",
-            ].map((item, index) => (
-              <div
-                key={index}
-                className="flex items-center justify-between border-b pb-2"
-              >
-                <span
-                  className={
-                    item === "Elements"
-                      ? "text-teal-500 font-semibold"
-                      : "text-black font-medium"
-                  }
-                >
-                  {item}
-                </span>
-                <FaPlus className="text-teal-500" />
-              </div>
-            ))}
-          </nav>
-
-          {/* Contact Info */}
-          <div className="mt-10 p-4 border rounded">
-            <p className="mb-2">09 Apr, 2025</p>
-            <p className="mb-2">6391 Elgin St. Celina, Delaware 10299</p>
-            <p className="mb-2">info@gmail.com</p>
-            <p>+888-0000-000</p>
-          </div>
+          <input
+            type="text"
+            className="border rounded px-4 py-2 flex-1"
+            placeholder="Type Your Products..."
+          />
         </div>
-      )}
-    </div>
-  );
-}
 
-function IconBadge({ icon, count }) {
-  return (
-    <div className="relative bg-teal-600 p-3 rounded-full my-2 hover:bg-teal-700 transition-all">
-      {icon}
-      {typeof count !== "undefined" && (
-        <span className="absolute -top-1 -right-1 bg-orange-400 text-white text-xs px-1.5 rounded-full">
-          {count}
-        </span>
-      )}
+        <nav className="space-y-4">
+          {[
+            "Home",
+            "Shop",
+            "Vendor",
+            "Pages",
+            "Elements",
+            "Blog",
+            "Contact"
+          ].map((item) => (
+            <div key={item} className="flex justify-between items-center">
+              <span className={`font-medium ${item === "Elements" ? "text-teal-500" : "text-black"}`}>
+                {item}
+              </span>
+              <i className="ri-add-line text-teal-500 text-xl"></i>
+            </div>
+          ))}
+        </nav>
+
+        <div className="mt-10 border rounded-lg p-4 text-sm text-gray-700 space-y-2">
+          <p>09 Apr, 2025</p>
+          <p>6391 Elgin St. Celina, Delaware 10299</p>
+          <p>info@gmail.com</p>
+          <p>+888-0000-000</p>
+        </div>
+      </div>
     </div>
   );
-}
+};
+
+export default SidePanel;

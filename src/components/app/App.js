@@ -3,6 +3,7 @@ import Card from "@/components/ui/card/App"
 import Category from "@/components/sections/category/App"
 import DealOfDay from "@/components/sections/dealofday/App"
 import 'remixicon/fonts/remixicon.css'
+import SidePanel from "../panel/SidePanel"
 
 const App = ({setFont})=> {
     return(
@@ -12,6 +13,7 @@ const App = ({setFont})=> {
             <Card />
             <Category />
             <DealOfDay />
+            <SidePanel/>
             </div>
         </>
     )
