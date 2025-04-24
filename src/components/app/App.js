@@ -5,6 +5,7 @@ import DealOfDay from "@/components/sections/dealofday/App"
 import 'remixicon/fonts/remixicon.css'
 import SidePanel from "../panel/SidePanel"
 import Hero from "@/components/sections/hero/App"
+import Facilities from "@/components/sections/facilities/App"
 
 const App = ({setFont})=> {
     return(
@@ -12,6 +13,7 @@ const App = ({setFont})=> {
             <Navbar setFont={setFont} />
             <div className="my-4">
             <Hero/>
+            <Facilities />
             {/* <Card /> */}
             <Category />
             <DealOfDay />
