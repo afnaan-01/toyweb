@@ -11,7 +11,7 @@ const App = () => {
     ];
 
     return (
-        <section className="w-full bg-teal-500">
+        <section className="w-full bg-teal-500 px-4">
             <div className="py-12 text-center flex flex-col items-center mt-3">
                 <h2 className="text-3xl font-bold text-white">Shop by Categories</h2>
                 <p className="text-white text-sm mt-2">Lorem ipsum dolor sit amet consectetur. Id fames there are many vulputate eget dolor.</p>

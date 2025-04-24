@@ -2,7 +2,7 @@ import Card from "@/components/ui/card/App"
 
 const App = () => {
     return (
-        <div className="w-full bg-[#ffeeda] flex justify-center py-10">
+        <div className="w-full bg-[#ffeeda] flex justify-center py-10 px-4">
             <div className="w-full max-w-[1400px]">
 
                 <div className="flex justify-between items-center p-4 w-full my-4">

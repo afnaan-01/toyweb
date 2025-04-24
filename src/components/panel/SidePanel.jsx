@@ -3,7 +3,7 @@ import "remixicon/fonts/remixicon.css";
 
 const SidePanel = () => {
   return (
-    <div className="flex bg-white w-full md:w-full lg:w-[35%] h-screen shadow-lg">
+    <div className="flex bg-white w-full md:w-full lg:w-[35%] h-screen shadow-lg hidden">
       {/* Left Sidebar */}
       <div className="bg-teal-500 w-20 flex flex-col items-center justify-between py-4 text-white">
         <div className="space-y-4">
