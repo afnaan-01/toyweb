@@ -1,5 +1,6 @@
 "use client"
 import Card from "@/components/ui/card/App"
+import { useState } from "react";
 import PortraitCard from "@/components/ui/card/PortraitCard";
 import LandscapeCard from "@/components/ui/card/LandscapeCard";
 import { useEffect } from "react";
