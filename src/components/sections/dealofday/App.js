@@ -1,4 +1,6 @@
 import Card from "@/components/ui/card/App"
+import PortraitCard from "@/components/ui/card/PortraitCard";
+import LandscapeCard from "@/components/ui/card/LandscapeCard";
 
 const App = () => {
     return (
@@ -14,10 +16,10 @@ const App = () => {
 
                 <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-4">
                      <div className="">
-                        <Card portrait={true} />
+                        <LandscapeCard/>
                      </div>
                      <div className="">
-                        <Card portrait={true} />
+                        <LandscapeCard/>
                      </div>
                 </div>
             </div>

@@ -1,20 +1,19 @@
 import Icons from "./Icons";
 
-const LandscapeCard = () => {
+const PortraitCard = () => {
     return (
-        <div className="border border-gray-200 rounded-lg shadow-md p-4 w-72 h-[380px] bg-white overflow-hidden">
-            {/* Product Image & Action Buttons */}
-            <div className="relative w-full">
+        <div className="border border-gray-200 rounded-lg shadow-md p-4 bg-white overflow-hidden flex items-center">
+            {/* Product Image */}
+            <div className="relative w-1/3">
                 <img
                     src="image.png"
                     alt="Product"
-                    className="object-cover rounded-lg"
+                    className="object-cover rounded-lg w-full"
                 />
-                <Icons floating={true} />
             </div>
 
             {/* Product Details */}
-            <div className="relative flex-1 bg-white hover:top-[-60px] pt-3 flex flex-col gap-0.5 top-0 transition-all duration-300">
+            <div className="flex-1 bg-white pl-4 flex flex-col gap-0.5">
                 <p className="text-gray-500 text-sm">Indoor Play</p>
                 <h3 className="font-bold text-lg">Galore: Rev Up The Playtimes Excitement!</h3>
 
@@ -27,15 +26,16 @@ const LandscapeCard = () => {
                     $46.00 <span className="text-gray-400 line-through text-sm">$56.00</span>
                 </div>
 
-                <div className="flex content-center mt-4 gap-3">
-                    <button className="group bg-teal-500 text-white rounded-full flex items-center justify-center space-x-2 hover:bg-amber-500 cursor-pointer transition-all duration-300 w-full py-2 px-6">
-                        <span><i className="ri-luggage-cart-line group-hover"></i></span>
+                <div className="flex items-center mt-4 gap-3">
+                    <button className="group bg-teal-500 text-white rounded-full flex items-center justify-center space-x-2 hover:bg-amber-500 transition-all duration-300 text-sm px-4 py-2">
+                        <span><i className="ri-luggage-cart-line"></i></span>
                         <span>Add To Cart</span>
                     </button>
+                    <Icons floating={false} />
                 </div>
             </div>
         </div>
     );
 };
 
-export default LandscapeCard;
+export default PortraitCard;
