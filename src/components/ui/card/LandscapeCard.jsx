@@ -15,7 +15,7 @@ const PortraitCard = () => {
             {/* Product Details */}
             <div className="flex-1 bg-white pl-4 flex flex-col gap-0.5">
                 <p className="text-gray-500 text-sm">Indoor Play</p>
-                <h3 className="font-bold text-lg">Galore: Rev Up The Playtimes Excitement!</h3>
+                <h3 className="font-bold text-base">Galore: Rev Up The Playtimes Excitement!</h3>
 
                 <div className="flex items-center space-x-1 text-yellow-500 mt-1">
                     <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
