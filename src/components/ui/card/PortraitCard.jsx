@@ -14,7 +14,7 @@ const LandscapeCard = () => {
             </div>
 
             {/* Product Details */}
-            <div className="relative bg-white pt-3 flex flex-col gap-0.5 top-0 transition-all duration-300">
+            <div className="relative bg-white pt-3 flex flex-col items-start gap-0.5 top-0 transition-all duration-300">
                 <p className="text-gray-500 text-sm">Indoor Play</p>
                 <h3 className="font-bold text-lg">Galore: Rev Up The Playtimes Excitement!</h3>
 
