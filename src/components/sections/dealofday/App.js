@@ -2,11 +2,15 @@
 import Card from "@/components/ui/card/App"
 import PortraitCard from "@/components/ui/card/PortraitCard";
 import LandscapeCard from "@/components/ui/card/LandscapeCard";
+import { useEffect } from "react";
 
 const App = () => {
 
-    const width = window.innerWidth;
-    const isMobile = width < 800; // Adjust the breakpoint as needed
+    useEffect(() => {
+        const width = window.innerWidth;
+        const isMobile = width < 800; 
+    })
+   // Adjust the breakpoint as needed
 
     return (
         <div className="w-full bg-[#ffeeda] flex justify-center py-10 px-4">
