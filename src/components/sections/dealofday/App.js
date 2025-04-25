@@ -1,3 +1,4 @@
+"use client"
 import Card from "@/components/ui/card/App"
 import PortraitCard from "@/components/ui/card/PortraitCard";
 import LandscapeCard from "@/components/ui/card/LandscapeCard";
