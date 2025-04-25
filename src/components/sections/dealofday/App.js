@@ -5,10 +5,11 @@ import LandscapeCard from "@/components/ui/card/LandscapeCard";
 import { useEffect } from "react";
 
 const App = () => {
+    const [isMobile, setIsMobile] = useState(false);
 
     useEffect(() => {
         const width = window.innerWidth;
-        const isMobile = width < 800; 
+        setIsMobile(width < 800); 
     })
    // Adjust the breakpoint as needed
 
