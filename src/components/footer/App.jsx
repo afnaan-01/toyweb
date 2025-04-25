@@ -6,27 +6,22 @@ const Footer = () => {
             <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
                 {/* Logo and Contact Info */}
                 <div>
-                    <h1 className="text-2xl font-bold text-orange-500">Toyup</h1>
+                    <h1 className="text-2xl font-bold text-orange-500">ToyWeb</h1>
                     <p className="text-gray-600 mt-4">
-                        Lorem ipsum dolor sit amet consectetur. Id fames there are many
-                        vulputate eget dolor.
+                        We provide the best toys for your children. Our toys are designed to be safe, fun, and educational.
                     </p>
                     <ul className="mt-4 space-y-2 text-gray-600">
                         <li className="flex items-center">
                             <span className="material-icons text-orange-500 mr-2">place</span>
-                            6391 Elgin St. Celina, Delaware 10299
+                            Nanded City, Nanded, Maharashtra, India
                         </li>
                         <li className="flex items-center">
                             <span className="material-icons text-orange-500 mr-2">phone</span>
-                            +000-1234-456789
+                            91-1234567890
                         </li>
                         <li className="flex items-center">
                             <span className="material-icons text-orange-500 mr-2">email</span>
-                            toyup@gmail.com
-                        </li>
-                        <li className="flex items-center">
-                            <span className="material-icons text-orange-500 mr-2">business</span>
-                            +000-1234-55000
+                            toyweb@gmail.com
                         </li>
                     </ul>
                 </div>
@@ -37,10 +32,7 @@ const Footer = () => {
                     <div className="w-10 h-1 bg-orange-500 mt-2 mb-4"></div>
                     <ul className="space-y-2 text-gray-600">
                         <li>Service Offerings</li>
-                        <li>How It Works</li>
                         <li>Pricing Table</li>
-                        <li>Service Areas</li>
-                        <li>Service FAQs</li>
                         <li>Contact Information</li>
                     </ul>
                 </div>
@@ -51,16 +43,13 @@ const Footer = () => {
                     <div className="w-10 h-1 bg-orange-500 mt-2 mb-4"></div>
                     <ul className="space-y-2 text-gray-600">
                         <li>Contact Us</li>
-                        <li>Store List</li>
-                        <li>Opening Hours</li>
                         <li>Returns & Exchanges</li>
-                        <li>Refund and Returns</li>
                         <li>Privacy Policy</li>
                     </ul>
                 </div>
 
                 {/* Newsletter */}
-                <div>
+                {/* <div>
                     <h2 className="text-lg font-bold text-gray-800">
                         Subscribe Our Newsletter
                     </h2>
@@ -83,9 +72,8 @@ const Footer = () => {
                         <span className="material-icons cursor-pointer">twitter</span>
                         <span className="material-icons cursor-pointer">linkedin</span>
                         <span className="material-icons cursor-pointer">instagram</span>
-                        <span className="material-icons cursor-pointer">tiktok</span>
                     </div>
-                </div>
+                </div> */}
             </div>
         </footer>
     );
