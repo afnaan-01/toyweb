@@ -6,8 +6,8 @@ const App = () => {
             <div className="w-full max-w-[1400px]">
 
                 <div className="flex justify-between items-center p-4 w-full my-4">
-                    <h2 className="text-4xl font-bold text-gray-900">Deal of The Day</h2>
-                    <button className="flex items-center gap-2 px-4 py-2 bg-white text-gray-700 border rounded-full shadow-sm hover:bg-gray-100">
+                    <h2 className="text-3xl font-bold text-gray-900">Deal of The Day</h2>
+                    <button className="flex items-center gap-2 px-3 py-1 bg-white text-gray-700 border rounded-full shadow-sm hover:bg-gray-100">
                         Explore all <span className="text-lg">&rarr;</span>
                     </button>
                 </div>
