@@ -1,19 +1,17 @@
 "use client"
 import App from "@/components/app/App";
-import { SettingProvider } from "@/settingcontext/SettingContext";
+import useSetting from "@/context/SettingContext";
 import Image from "next/image";
 
 import { useState } from "react";
 
 export default function Home() {
 
-  const [font, setFont] = useState("");
+  const {font, setFont} = useSetting();
 
   return (
-    <div className={`font-baloo-all ${font}`}>
-      <SettingProvider value={{ font, setFont }}>
-        <App setFont={setFont} />
-      </SettingProvider>
-    </div>
+      <div className={`font-baloo-all ${font}`}>
+        <App />
+      </div>
   );
 }

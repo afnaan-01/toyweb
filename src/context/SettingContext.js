@@ -1,13 +1,17 @@
+"use client";
+
 import { createContext, useContext } from "react";
 import { useState } from "react";
 import { useEffect } from "react";
 
 const SettingContext = createContext();
 
-const SettingProvider = ({ children}) =>{
+const SettingProvider = ({ children }) => {
 
-    return(
-        <SettingContext.Provider value={{}}>
+    const [font, setFont] = useState("");
+
+    return (
+        <SettingContext.Provider value={{ font, setFont }}>
             {children}
         </SettingContext.Provider>
     )
@@ -15,5 +19,5 @@ const SettingProvider = ({ children}) =>{
 
 const useSetting = () => useContext(SettingContext);
 
-export {SettingProvider};
+export { SettingContext, SettingProvider };
 export default useSetting;

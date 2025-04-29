@@ -3,10 +3,13 @@
 import Topbar from "./Topbar";
 import Leftbar from "./Leftbar"
 import Rightbar from "./Rightbar";
+import useSetting from "@/context/SettingContext";
 import { useState } from "react";
 
 
-const App = ({ setFont }) => {
+const App = () => {
+
+    const { font, setFont } = useSetting();
 
     const iconCss = "relative w-10 h-10 flex justify-center items-center bg-teal-600 rounded-full cursor-pointer";
     const notifiCss = "absolute -top-1 -right-1 bg-orange-500 text-xs px-1 rounded-full";
@@ -19,7 +22,7 @@ const App = ({ setFont }) => {
                 {/* Main Navbar */}
                 <div className="flex justify-between items-center gap-5 px-4 py-4 max-w-[1400px] w-full m-x">
                     <Leftbar />
-                    <Rightbar setFont={setFont} />
+                    <Rightbar />
                 </div>
             </header>
 

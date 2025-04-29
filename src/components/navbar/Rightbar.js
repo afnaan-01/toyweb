@@ -1,5 +1,12 @@
-const Rightbar = ({setFont}) => {
+"use client"
 
+import { SettingContext } from "@/context/SettingContext";
+import useSetting from "@/context/SettingContext";
+
+const Rightbar = () => {
+
+    const { font, setFont } = useSetting();
+    
     const iconCss = "relative w-10 h-10 flex justify-center items-center bg-teal-600 rounded-full cursor-pointer";
     const notifiCss = "absolute -top-1 -right-1 bg-orange-500 text-xs px-1 rounded-full";
 
@@ -16,7 +23,7 @@ const Rightbar = ({setFont}) => {
 
             {/* Icons */}
             <div className="flex items-center space-x-4">
-                <div className={iconCss } >
+                <div className={iconCss} >
                     <i className="ri-refresh-line"></i>
                     <span className={notifiCss}>0</span>
                 </div>
@@ -24,7 +31,7 @@ const Rightbar = ({setFont}) => {
                     <i className="ri-heart-line"></i>
                     <span className={notifiCss}>0</span>
                 </div>
-                <div className={iconCss } onClick={()=> setFont("")}>
+                <div className={iconCss} onClick={() => setFont("")}>
                     <i className="ri-luggage-cart-line"></i>
                     <span className={notifiCss}>0</span>
                 </div>
@@ -32,7 +39,7 @@ const Rightbar = ({setFont}) => {
                     <i className="ri-luggage-cart-line"></i>
                     <span className="absolute -top-2 -right-2 bg-orange-500 text-xs px-1 rounded-full">0</span>
                 </div> */}
-                <span onClick={()=> setFont("baloo-2-all")} className={iconCss}>☰</span>
+                <span onClick={() => setFont("baloo-2-all")} className={iconCss}>☰</span>
             </div>
         </>
     )

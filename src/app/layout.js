@@ -1,5 +1,7 @@
+
 import { Geist, Geist_Mono, Baloo_2 } from "next/font/google";
 import "./globals.css";
+import { SettingContext, SettingProvider } from "@/context/SettingContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -38,7 +40,9 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${baloo.variable} antialiased`}
       >
-        {children}
+        <SettingProvider>
+          {children}
+        </SettingProvider>
       </body>
     </html>
   );

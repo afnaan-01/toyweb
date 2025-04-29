@@ -1,7 +1,7 @@
 import React from 'react';
 
 const facilityCard = ({card}) => {
-    console.log(card);
+    // console.log(card);
     return (
         <div className={`flex items-center p-4 ${card.color} rounded-lg shadow-md gap-2 py-8`}>
             <div className="flex-shrink-0">
