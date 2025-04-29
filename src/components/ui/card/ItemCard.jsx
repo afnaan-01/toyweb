@@ -2,7 +2,7 @@ import React from "react";
 
 const ItemCard = () => {
     return (
-        <div className="flex flex-col items-center rounded-lg p-4">
+        <div className="flex flex-col rounded-lg p-4">
             <div className="flex-shrink-0 w-full bg-blue-100 rounded-lg p-4">
                 <img
                     src="image.png"
