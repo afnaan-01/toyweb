@@ -19,7 +19,7 @@ const App = () => {
                     <h2 className="text-3xl font-bold">Explore Popular Toys</h2>
                     <p className="text-sm mt-2">We Provide Popular Toys for your children's satisfaction</p>
 
-                    <div className='w-full grid grid-cols-1 lg:grid-cols-4 gap-4 my-2'>
+                    <div className='w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 my-2'>
 
                        <PortraitCard />
                        <PortraitCard />
