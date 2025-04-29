@@ -17,7 +17,7 @@ const App = ({ setFont }) => {
 
                 <Topbar />
                 {/* Main Navbar */}
-                <div className="flex justify-between items-center gap-5 py-4 max-w-[1400px] w-full m-x">
+                <div className="flex justify-between items-center gap-5 px-4 py-4 max-w-[1400px] w-full m-x">
                     <Leftbar />
                     <Rightbar setFont={setFont} />
                 </div>
