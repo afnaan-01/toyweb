@@ -1,8 +1,16 @@
 import Icons from "./Icons";
+import { useRouter } from "next/navigation";
 
 const PortraitCard = () => {
+
+    const router = useRouter();
+
+    const handleProduct = ()=>{
+        router.push("/product");
+    }
+
     return (
-        <div className="border border-gray-200 rounded-lg shadow-md p-4 bg-white overflow-hidden flex items-center">
+        <div className="border border-gray-200 rounded-lg shadow-md p-4 bg-white overflow-hidden flex items-center" onClick={handleProduct}>
             {/* Product Image */}
             <div className="relative w-1/3">
                 <img
