@@ -1,8 +1,5 @@
 import Icons from "./Icons";
-import { useRouter } from "next/navigation";
 const App = ({ portrait }) => {
-
-    const router = useRouter();
 
     return (
         <div

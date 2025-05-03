@@ -1,8 +1,13 @@
 import React from "react";
+import { useRouter } from "next/navigation";
 
 const ItemCard = () => {
+    const router = useRouter();
+    const handleProduct = ()=>{
+        router.push("/product");
+    }
     return (
-        <div className="flex flex-col rounded-lg p-4">
+        <div className="flex flex-col rounded-lg p-4" onClick={handleProduct}>
             <div className="flex-shrink-0 w-full bg-blue-100 rounded-lg p-4">
                 <img
                     src="image.png"
