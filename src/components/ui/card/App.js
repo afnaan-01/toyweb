@@ -1,6 +1,9 @@
 import Icons from "./Icons";
-
+import { useRouter } from "next/navigation";
 const App = ({ portrait }) => {
+
+    const router = useRouter();
+
     return (
         <div
             className={`border border-gray-200 rounded-lg shadow-md p-4 ${portrait ? "w-full h-full flex items-center" : "w-72"} h-[380px] bg-white overflow-hidden`}>
