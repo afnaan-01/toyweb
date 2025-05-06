@@ -10,10 +10,10 @@ import SpecialItems from "@/components/sections/specialItems/App"
 import PopularToys from "@/components/sections/populartoys/App"
 import Footer from "../footer/App"
 
-const App = ({setFont})=> {
+const App = ()=> {
     return(
         < >
-            <Navbar setFont={setFont} />
+            <Navbar />
             <div className="my-4">
             <Hero/>
             <Facilities />

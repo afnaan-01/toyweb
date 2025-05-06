@@ -13,6 +13,10 @@ const App = () => {
            <img src="category/img2.png" alt="" className='w-full shrink-0 snap-start' />
            <img src="category/img2.png" alt="" className='w-full shrink-0 snap-start' />
          </div>
+
+         <div>
+           <h2 className='text-3xl font-bold'>Kids Toy, Fun Puzzle</h2>
+         </div>
        </div>
     </div>
   );
