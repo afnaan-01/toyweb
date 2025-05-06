@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Navbar from "@/components/navbar/App";
 import Directory from '../collection/Directory';
+import Footer from '../footer/App';
 
 const App = () => {
 
@@ -154,6 +155,8 @@ const App = () => {
         </div>
 
       </div>
+
+      <Footer/>
     </div>
   );
 };
