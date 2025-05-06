@@ -1,8 +1,11 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Navbar from "@/components/navbar/App";
 import Directory from '../collection/Directory';
 
 const App = () => {
+
+  const [desActive, setDesActive] = useState(true);
+
   return (
     <div className='w-full'>
       <Navbar />
@@ -77,6 +80,8 @@ const App = () => {
               <i className="ri-checkbox-circle-line text-lg"></i> In stock
             </div>
 
+
+
             {/* Quantity + Wishlist */}
             <div className="flex items-center gap-3">
               <div className="flex items-center border rounded">
@@ -88,16 +93,16 @@ const App = () => {
               <button className="w-10 h-10 rounded-md bg-white border flex items-center justify-center text-lg">
                 <i className="ri-heart-line"></i>
               </button>
-              
+
             </div>
 
             {/* Cart and Shop */}
             <div className="flex gap-3">
-            <button className="border px-5 py-2 rounded-md flex items-center gap-2 cursor-pointer">
+              <button className="border px-5 py-2 rounded-md flex items-center gap-2 cursor-pointer">
                 <i className="ri-shopping-cart-line"></i> Add to cart
               </button>
-            <button className="bg-teal-500 text-white px-5 py-2 rounded-md flex items-center gap-2 hover:bg-teal-600 cursor-pointer">
-            <i class="ri-shopping-bag-line"></i> Shop Now
+              <button className="bg-teal-500 text-white px-5 py-2 rounded-md flex items-center gap-2 hover:bg-teal-600 cursor-pointer">
+                <i class="ri-shopping-bag-line"></i> Shop Now
               </button>
             </div>
 
@@ -108,19 +113,44 @@ const App = () => {
               <div><strong>Tags:</strong> 4–5 years, 8–9 years</div>
               <div><strong>MFG:</strong> 05/01/2024</div>
             </div>
-
-            {/* Tabs */}
-            <div className="bg-white rounded-lg p-4 shadow-sm">
-              <div className="flex gap-4 justify-center mb-4">
-                <button className="bg-teal-500 text-white px-5 py-2 rounded-full">Description</button>
-                <button className="bg-gray-100 px-5 py-2 rounded-full text-gray-700">Reviews</button>
-              </div>
-              <p className="text-gray-600 text-sm">
-                Lorem ipsum dolor sit amet consectetur. Dui elit hac massa nulla nibh neque.
-                Tellus convallis et viverra mattis senectus urna risus velit...
-              </p>
-            </div>
           </div>
+        </div>
+
+        {/* Tabs */}
+        <div className="w-full bg-white rounded-lg p-4 shadow-sm">
+          <div className="flex gap-4 justify-center mb-4">
+
+            <button
+              className={`${desActive ? "bg-teal-500 text-white" : "bg-gray-100 text-gray-700"} px-5 py-2 rounded-full`}
+              onClick={() => setDesActive(true)}>Description</button>
+
+            <button
+             className={`${!desActive ? "bg-teal-500 text-white" : "bg-gray-100 text-gray-700"} px-5 py-2 rounded-full`}
+             onClick={()=> setDesActive(false)}
+             >Reviews</button>
+
+          </div>
+
+          <div>
+
+            {
+              desActive && (
+                <p className="text-gray-600 text-base">
+                  Lorem ipsum dolor sit amet consectetur. Dui elit hac massa nulla nibh neque.
+                  Tellus convallis et viverra mattis senectus urna risus velit...
+                </p>
+              )
+              ||
+              (
+                <div>
+                  <p className='text-center'>No Reviews</p>
+                </div>
+              )
+
+            }
+
+          </div>
+
         </div>
 
       </div>
